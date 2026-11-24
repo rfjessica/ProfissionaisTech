@@ -1,4 +1,4 @@
-### Profissionais Tech na América
+# Profissionais Tech na América
 
 ---
 
