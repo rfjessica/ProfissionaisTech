@@ -6,7 +6,7 @@
 
 O objetivo do projeto é explorar **dados fictícios** de profissionais da área de tecnologia nos Estados Unidos, utilizando informações obtidas por meio de **APIs**.
 
-Assim, colocamos em prática diversas etapas do processo de análise de dados, desde a coleta e preparação das informações até a análise exploratória e a identificação de padrões.
+Assim, colocamos em prática diversas etapas do processo de análise de dados: desde a coleta e preparação das informações até a análise exploratória e a identificação de padrões.
 
 ---
 
@@ -68,7 +68,7 @@ Também foi possível perceber como a preparação dos dados influencia a qualid
 
 ### ⚠️ Observação
 
-Este é um projeto de estudo desenvolvido com dados fictícios, com finalidade de aprendizado e prática em Ciência de Dados.
+Este é um projeto de estudo desenvolvido com dados fictícios, com finalidade de aprendizado e prática em Análise de Dados.
 
 ---
 
